@@ -1,1 +1,1 @@
-https://discord.gg/sKBAbvR7Qy
+https://discord.com/invite/r42jnKKWa8
